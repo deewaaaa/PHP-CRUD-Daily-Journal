@@ -10,3 +10,4 @@
 - Create, Read, Update, Delete artikel (`admin.php`)
 - Upload gambar dan pencarian artikel
 - Artikel di `index.php` diambil dari database
+- Search Data dengan jQuery AJAX: ketik di kolom cari pada `admin.php`, tabel diperbarui lewat `article_search.php` tanpa reload
